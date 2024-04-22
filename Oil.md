@@ -31,8 +31,6 @@
 * Desert Oil Field
 * Cold Desert Oil Field
 
-<p float="left">
-    <img src="/images/ocean_oil_field.png" alt="Ocean Oil Field" width="250px" />
-    <img src="/images/desert_oil_field.png" alt="Desert Oil Field" width="250px" />
-    <img src="/images/cold_desert_oil_field.png" alt="Cold Desert Oil Field" width="250px" />
-</p>
+[[/images/ocean_oil_field.png|"Ocean Oil Field" width=250px]]
+[[/images/desert_oil_field.png|"Desert Oil Field" width=250px]]
+[[/images/cold_desert_oil_field.png|"Cold Desert Oil Field" width=250px]]
