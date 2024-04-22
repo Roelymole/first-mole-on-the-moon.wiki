@@ -1,0 +1,32 @@
+## Oil Biomes
+
+### Vanilla
+
+* Ocean (including Deep Ocean and Frozen Ocean)
+* Cold Beach
+* Desert (including Desert Hills and Mutated Desert/Desert M)
+* Extreme Hills (including Mutated Extreme Hills/Extreme Hills M)
+* Ice Plains
+* Savanna
+* Mesa
+
+### Biomes O' Plenty
+
+* Brushland
+* Cold Desert
+* Dead Forest
+* Dead Swamp
+* Gravel Beach
+* Outback
+* Quagmire
+* Shield
+* Snowy Tundra
+* Tundra
+* Wasteland
+* Xeric Shrubland
+
+### Excessive Oil Biomes
+
+* Ocean Oil Field
+* Desert Oil Field
+* Cold Desert Oil Field
