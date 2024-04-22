@@ -37,7 +37,7 @@
 
 ## Oil Rig
 
-<img src="images/oil_rig.png" alt="Oil Rig" title="Oil Rig" />
+<img src="images/oil_rig.png" alt="Oil Rig" title="Oil Rig" width="805px" />
 <img src="images/oil_rig_side.png" alt="Oil Rig Side" title="Oil Rig Side" width="400px" />
 <img src="images/oil_rig_diagonal.png" alt="Oil Rig Diagonal" title="Oil Rig Diagonal" width="400px" />
 <img src="images/oil_rig_quarters.png" alt="Oil Rig Quarters" title="Oil Rig Quarters" width="400px" />
