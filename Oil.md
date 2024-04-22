@@ -34,3 +34,11 @@
 <img src="images/ocean_oil_field.png" alt="Ocean Oil Field" title="Ocean Oil Field" width="400px" />
 <img src="images/desert_oil_field.png" alt="Desert Oil Field" title="Desert Oil Field" width="400px" />
 <img src="images/cold_desert_oil_field.png" alt="Cold Desert Oil Field" title="Cold Desert Oil Field" width="400px" />
+
+## Oil Rig
+
+<img src="images/oil_rig.png" alt="Oil Rig" title="Oil Rig" width="400px" />
+<img src="images/oil_rig_side.png" alt="Oil Rig Side" title="Oil Rig Side" width="400px" />
+<img src="images/oil_rig_diagonal.png" alt="Oil Rig Diagonal" title="Oil Rig Diagonal" width="400px" />
+<img src="images/oil_rig_quarters.png" alt="Oil Rig Quarters" title="Oil Rig Quarters" width="400px" />
+<img src="images/oil_rig_refinery.png" alt="Oil Rig Refinery" title="Oil Rig Refinery" width="400px" />
