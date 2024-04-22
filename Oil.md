@@ -1,5 +1,9 @@
 ## Oil Biomes
 
+In order to get to the Moon, you are going to need fuel (specifically Light Fuel), and in order to get fuel, you need to find oil.
+
+The biomes that oil spouts can be found in are listed below.
+
 ### Vanilla
 
 * Ocean (including Deep Ocean and Frozen Ocean)
@@ -26,6 +30,8 @@
 * Xeric Shrubland
 
 ### Excessive Oil Biomes
+
+There are some biomes where you are much more likely to find oil (although this is not a guarantee, especially if the biome is small), they are as follows:
 
 * Ocean Oil Field
 * Desert Oil Field
