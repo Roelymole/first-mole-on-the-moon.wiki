@@ -30,3 +30,5 @@
 * Ocean Oil Field
 * Desert Oil Field
 * Cold Desert Oil Field
+
+[[/images/cold_desert_oil_field.png|Cold Desert Oil Field]]
